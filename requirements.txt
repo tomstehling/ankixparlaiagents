@@ -1,1 +1,7 @@
-google-generativeai\nopenai\npython-dotenv\npydantic
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-google-genai
+python-dotenv
+pydantic
